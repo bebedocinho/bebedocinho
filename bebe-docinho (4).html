@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Bebê Docinho - Roupinhas cheias de amor</title>
+  <style>
+    body {
+      font-family: 'Poppins', sans-serif;
+      margin: 0;
+      background-color: #fffaf9;
+      color: #444;
+    }
+    header {
+      background-color: #ffe6eb;
+      color: #d45b7a;
+      text-align: center;
+      padding: 1.5rem 1rem;
+      font-size: 2rem;
+      font-weight: bold;
+      letter-spacing: 1px;
+    }
+    nav {
+      background-color: #ffdfe6;
+      text-align: center;
+      padding: 0.8rem;
+    }
+    nav a {
+      text-decoration: none;
+      color: #d45b7a;
+      margin: 0 1.2rem;
+      font-weight: 500;
+      font-size: 1.1rem;
+    }
+    nav a:hover {
+      text-decoration: underline;
+    }
+    .container {
+      padding: 2rem;
+      text-align: center;
+    }
+    h2 {
+      color: #d45b7a;
+      margin-top: 2rem;
+    }
+    .produtos {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 1.5rem;
+      margin-top: 1rem;
+    }
+    .produto {
+      background-color: #fff;
+      border-radius: 15px;
+      box-shadow: 0 3px 10px rgba(0,0,0,0.08);
+      padding: 1rem;
+      transition: transform 0.3s;
+    }
+    .produto:hover {
+      transform: scale(1.03);
+    }
+    .produto img {
+      width: 100%;
+      height: 240px;
+      object-fit: cover;
+      border-radius: 10px;
+    }
+    .produto h3 {
+      margin: 0.8rem 0 0.3rem;
+      color: #d45b7a;
+    }
+    .produto p {
+      font-weight: bold;
+      color: #444;
+    }
+    .btn {
+      background-color: #ffd0d9;
+      color: #d45b7a;
+      border: none;
+      padding: 0.6rem 1.2rem;
+      border-radius: 25px;
+      cursor: pointer;
+      margin-top: 0.5rem;
+      font-weight: bold;
+    }
+    .btn:hover {
+      background-color: #ffb6c1;
+    }
+    footer {
+      text-align: center;
+      background-color: #ffe6eb;
+      padding: 1rem;
+      color: #d45b7a;
+      margin-top: 3rem;
+      font-size: 0.9rem;
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  Bebê Docinho
+</header>
+
+<nav>
+  <a href="#inicio">Início</a>
+  <a href="#produtos">Produtos</a>
+  <a href="#contato">Contato</a>
+</nav>
+
+<section class="container" id="inicio">
+  <h2>Roupinhas confortáveis e cheias de amor 💖</h2>
+  <p>Bem-vindo(a) à loja Bebê Docinho! Aqui você encontra peças delicadas e macias para o seu pequeno tesouro.</p>
+</section>
+
+<section class="container" id="produtos">
+  <h2>Nossos Produtos</h2>
+
+  <div class="produtos">
+    <div class="produto">
+      <img src="IMG-20250902-WA0055.jpg" alt="Body de bebê">
+      <h3>Body</h3>
+      <p>R$ 25,00</p>
+      <a href="https://wa.me/5511991458614?text=Olá,+vi+os+bodies+na+loja+Bebê+Docinho+e+quero+fazer+meu+pedido+💖" target="_blank">
+        <button class="btn">Comprar pelo WhatsApp</button>
+      </a>
+    </div>
+
+    <div class="produto">
+      <img src="IMG-20251003-WA0003.jpg" alt="Macaquinho de bebê">
+      <h3>Macaquinho</h3>
+      <p>R$ 35,00</p>
+      <a href="https://wa.me/5511991458614?text=Olá,+vi+os+macaquinhos+na+loja+Bebê+Docinho+e+quero+fazer+meu+pedido+💖" target="_blank">
+        <button class="btn">Comprar pelo WhatsApp</button>
+      </a>
+    </div>
+
+    <div class="produto">
+      <img src="IMG_20251106_103553.jpg" alt="Macacão de bebê">
+      <h3>Macacão</h3>
+      <p>R$ 50,00</p>
+      <a href="https://wa.me/5511991458614?text=Olá,+vi+os+macacões+na+loja+Bebê+Docinho+e+quero+fazer+meu+pedido+💖" target="_blank">
+        <button class="btn">Comprar pelo WhatsApp</button>
+      </a>
+    </div>
+
+    <div class="produto">
+      <img src="IMG_20251106_104138.jpg" alt="Vestido de bebê">
+      <h3>Vestido</h3>
+      <p>R$ 50,00</p>
+      <a href="https://wa.me/5511991458614?text=Olá,+vi+os+vestidos+na+loja+Bebê+Docinho+e+quero+fazer+meu+pedido+💖" target="_blank">
+        <button class="btn">Comprar pelo WhatsApp</button>
+      </a>
+    </div>
+  </div>
+</section>
+
+<section class="container" id="contato">
+  <h2>Contato</h2>
+  <p>📞 (11) 99145-8614</p>
+  <p>💬 Fale conosco pelo WhatsApp e faça seu pedido!</p>
+  <a href="https://wa.me/5511991458614?text=Olá,+vi+os+produtos+na+loja+Bebê+Docinho+e+quero+fazer+meu+pedido+💖" target="_blank">
+    <button class="btn">Enviar mensagem</button>
+  </a>
+</section>
+
+<footer>
+  © 2025 Bebê Docinho - Todos os direitos reservados
+</footer>
+
+</body>
+</html>
